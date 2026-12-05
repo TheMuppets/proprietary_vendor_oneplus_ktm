@@ -818,6 +818,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ktm/proprietary/odm/etc/init/vendor.oplus.hardware.eid@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.eid@1.0-service.rc \
     vendor/oneplus/ktm/proprietary/odm/etc/libese-tms.conf:$(TARGET_COPY_OUT_ODM)/etc/libese-tms.conf \
     vendor/oneplus/ktm/proprietary/odm/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nci.conf \
+    vendor/oneplus/ktm/proprietary/odm/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_V1_0.xml \
     vendor/oneplus/ktm/proprietary/odm/etc/mixer_paths.xml:$(TARGET_COPY_OUT_ODM)/etc/mixer_paths.xml \
     vendor/oneplus/ktm/proprietary/odm/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_1C_00:$(TARGET_COPY_OUT_ODM)/etc/nfc/SEC_THN31_FW_VTP.txt.bin_thn31_fw_D1_1C_00 \
     vendor/oneplus/ktm/proprietary/odm/etc/nfc/libnfc-tms.conf_24851:$(TARGET_COPY_OUT_ODM)/etc/nfc/libnfc-tms.conf_24851 \
@@ -1177,6 +1178,32 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ktm/proprietary/vendor/firmware/CAMERA_ICP_970.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_970.elf \
     vendor/oneplus/ktm/proprietary/vendor/firmware/CAMERA_ICP_970.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_970.mbn \
     vendor/oneplus/ktm/proprietary/vendor/firmware/CAMERA_ICP_970.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_970.mdt \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b00 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b01 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b02 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b03 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b04 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b05 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b06 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b07 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b08 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b09 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b10 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b11 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b12 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b13 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b14 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b15 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b16 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b17 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b18 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b19 \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mbn \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mdt \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/gen80000_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_aqe.fw \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/gen80000_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_gmu.bin \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/gen80000_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_sqe.fw \
+    vendor/oneplus/ktm/proprietary/vendor/firmware/gen80000_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_zap.mbn \
     vendor/oneplus/ktm/proprietary/vendor/firmware/vpu35_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu35_4v.mbn \
     vendor/oneplus/ktm/proprietary/vendor/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig.bin \
     vendor/oneplus/ktm/proprietary/vendor/lib64/camera/bitmlconfig_sm7550.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig_sm7550.bin \
@@ -1495,6 +1522,18 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     7816-3-T1 \
+    libQnnHtp.aiboost \
+    libQnnHtpV79Stub.aiboost \
+    libQnnSystem.aiboost \
+    libQnnHtpV79Skel.aiframe_signed \
+    libQnnHtpV79Skel.aiframe_unsigned \
+    libQnnHtp.aiframe \
+    libQnnHtpPrepare.aiframe \
+    libQnnHtpV79Stub.aiframe \
+    libQnnSystem.aiframe \
+    libaiboost_qnn_external_delegate \
+    libqcom_llm \
+    libtransformer_lite \
     com.qti.sensor.ktmFront \
     com.qti.sensor.ktmMain \
     com.qti.sensor.ktmWide \
@@ -1558,6 +1597,14 @@ PRODUCT_PACKAGES += \
     libOpo_awb \
     libPDParamParser \
     libPanelChaplin \
+    libQnnCpu \
+    libQnnGpu \
+    libQnnHtp \
+    libQnnHtpPrepare \
+    libQnnHtpV79CalculatorStub \
+    libQnnHtpV79Stub \
+    libQnnSaver \
+    libQnnSystem \
     libRedeyeReduce \
     libSpecRecon \
     libSuperRaw \
@@ -1568,7 +1615,14 @@ PRODUCT_PACKAGES += \
     lib_rectify \
     libaecCustom \
     libai_perception_scene_detect \
+    libaiboost \
+    libaiboost_llm \
+    libaiboost_qnn_external_delegate_te \
+    libaiboost_qnn_sr \
+    libaiboost_sr \
     libaiboost_sydet \
+    libaiboost_te \
+    libaiboost_ubwc \
     libaisal \
     libaisd \
     libaisd_fullfov \
@@ -1669,7 +1723,20 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     vendor.tms.tmsese_aidl-V1-ndk \
     vendor.tms.tmsnfc_aidl-V1-ndk \
+    odm_lib_rfsa_adsp_aiboost_signed_libQnnHtpV79Skel_so \
+    odm_lib_rfsa_adsp_aiboost_signed_libaiboostubwc_skel_so \
+    odm_lib_rfsa_adsp_capi_v3_oprec_so \
+    odm_lib_rfsa_adsp_libCalculator_skel_so \
+    odm_lib_rfsa_adsp_libQnnHtpV79_so \
+    odm_lib_rfsa_adsp_libQnnHtpV79Skel_so \
+    odm_lib_rfsa_adsp_libQnnSaver_so \
+    odm_lib_rfsa_adsp_libSuperRawPost_skel_so \
+    odm_lib_rfsa_adsp_libarc_gk_pt_hvx_skel_so \
+    odm_lib_rfsa_adsp_libarc_htp_driver_skel_so \
+    odm_lib_rfsa_adsp_libhvxFaceBeautyPre_skel_so \
+    odm_lib_rfsa_adsp_libktveffect_so \
     odm_lib_rfsa_adsp_libtfadsp_sb5_5_rx_so \
+    odm_lib_rfsa_adsp_nlc_bgth_v1_5_so \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \
